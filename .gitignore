@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/*.jsonl
+logs/visuals/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files (to be cleaned up)
+test_*.py
+*_test.py
+simple_test.py
+final_check.py
+verify_params.py
+check_path.py
+comprehensive_test.py
+quick_check.py
+learning_info.py
+VERIFICATION_REPORT.py
+README_OPTIMIZATION.md

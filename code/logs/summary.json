@@ -1,0 +1,8 @@
+{
+  "total_episodes": 120,
+  "success_count": 1,
+  "success_rate": 0.008333333333333333,
+  "success_mean_steps": 200,
+  "success_median_steps": 200,
+  "success_mean_reward": 14.0
+}
